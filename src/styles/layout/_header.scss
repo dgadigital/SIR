@@ -1,0 +1,173 @@
+// //main: ../main.scss
+
+// // -----------------------------------------------------------------------------
+// // This file contains all styles related to the header of the site/application.
+// // -----------------------------------------------------------------------------
+
+header {
+
+    &.sticky {
+        .navbar {
+            box-shadow: 0 5px 14px -4px rgba(189, 189, 189, 0.28);
+            position: fixed;
+            top: 0;
+            right: 0;
+            left: 0;
+            z-index: 1030;
+
+            padding-top: 15px;
+            padding-bottom: 15px;
+            background-color: #fff;
+            transition: padding 0.2s;
+        }
+    }
+
+    .navbar  {
+        .dropdown {
+            .nav-link {
+                padding-right: 23px;
+            }
+
+            .dropdown-toggle {
+                position: absolute;
+                right: 5px;
+                top: 50%;
+                transform: translateY(-50%);
+
+                @media (max-width: 1199px) {
+                    top: 0;
+                    transform: none;
+                }
+
+                &:after {
+                    content: '';
+                    display: none;
+                }
+            }
+        }
+    }
+
+    .text-purple {
+        color: #4b2d52;
+        font-size: 14px;
+        text-decoration: none;
+    }
+
+    .navbar-brand {
+        img {
+            width: 157px;
+            height: 65px;
+        }
+    }
+
+    .phone-link:hover {
+    text-decoration: underline;
+    }
+
+    .navbar-nav {
+        width: 70%;
+        justify-content: space-between;
+        
+        .nav-link {
+            color: #4b2d52;
+            text-transform: uppercase;
+            font-size: 13px;
+            padding: 0.5rem 1rem;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s ease;
+        }
+
+        .nav-link:hover {
+            border-bottom: 2px solid #4b2d52;
+            font-weight: 700;
+        }
+
+        .nav-link.active {
+            font-weight: 600;
+            border-bottom: 2px solid #4b2d52;
+        }
+    }
+
+    .header-cta {
+        .tel-nav {
+            display: flex;
+            align-items: center;
+            margin-left: 20px;
+            color: $brand-color;
+
+            svg {
+                margin-right: 2px;
+            }
+
+            @media (max-width: 1199px) {
+                display: none !important;
+            }
+        }
+
+        @media (max-width: 991px) {
+            display: none !important;
+        }
+    }
+}
+
+.navbar-collapse {
+    justify-content: center;
+     box-shadow: none;
+
+    @media (max-width: 991px) {
+        position: fixed;
+        width: 75%;
+        left: -75%;
+        top: 0;
+        z-index: 100;
+        height: 100vh;
+        -webkit-transition: .3s all;
+        transition: .3s all;
+
+        padding: 50px 20px;
+    }
+
+
+    &.open {
+        left: 0;
+        transition: .3s all;
+        background-color: #fff;
+        box-shadow: 32px 0px 47px -8px rgba(0,0,0,0.1);
+    }
+}
+
+.navbar-toggler {
+        background: transparent;
+        border: none;
+        display: inline-block;
+        padding: 0;
+        cursor: pointer;
+        position: relative;
+        margin-left: 20px;
+
+        @media (min-width: 1200px) {
+            display: none;
+        }
+      }
+  
+.bar {
+    display: block;
+    width: 30px;
+    height: 4px;
+    background-color: #333;
+    margin: 6px auto;
+    transition: all 0.3s ease;
+    border-radius: 50px;
+}
+
+.navbar-toggler.open .bar-1 {
+    transform: translateY(10px) rotate(45deg);
+}
+
+.navbar-toggler.open .bar-2 {
+    opacity: 0; 
+}
+
+.navbar-toggler.open .bar-3 {
+    transform: translateY(-10px) rotate(-45deg);
+}

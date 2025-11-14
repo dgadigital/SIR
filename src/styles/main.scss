@@ -1,0 +1,52 @@
+@charset 'UTF-8';
+
+// 1. Configuration and helpers
+@import
+  'utils/functions',
+  'utils/mixins';
+
+// 2. Vendors
+@import
+  'vendors/swiper',
+  'vendors/bootstrap',
+  'vendors/font-awesome';
+
+// 3. Base stuff
+@import
+  'base/variables',
+  'base/base',
+  'base/fonts',
+  'base/typography',
+  'base/helpers';
+
+// 4. Layout-related sections
+@import
+  'layout/header',
+  'layout/footer';
+
+// 5. Components
+@import
+  'components/buttons';
+
+// 6. Page-specific styles
+@import
+  'pages/home';
+
+// 7. Themes
+@import
+  'themes/default';
+
+// 8. Sections
+@import
+  'sections/header-banner',
+  'sections/text-and-image',
+  'sections/text-and-full-image',
+  'sections/logo-list',
+  'sections/hover-box',
+  'sections/case-grid',
+  'sections/clinic-locations',
+  'sections/accordions',
+  'sections/banner',
+  'sections/mission',
+  'sections/our-team',
+  'sections/news-blogs';

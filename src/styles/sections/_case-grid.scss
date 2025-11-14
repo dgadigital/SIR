@@ -1,0 +1,43 @@
+.case-grid {
+
+    .case-wrapper {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 18px;
+    }
+
+    .case-card {
+        width: calc(33.333% - 18.66px);
+        padding: 32px 26px;
+        text-align: center;
+        border-radius: 20px;
+        border: 1px solid $brand-color;
+
+        @media (max-width: 991px) {
+            width: calc(50% - 18.66px);
+        }
+
+        @media (max-width: 767px) {
+            width: calc(100%);
+        }
+
+        h3 {
+            padding-bottom: 18px;
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        p {
+            font-size: 14px;
+        }
+
+        ul li {
+            text-align: left;
+        }
+    }
+
+    .bottom-cta {
+        padding-top: 100px;
+    }
+}

@@ -1,0 +1,65 @@
+//main: ../main.scss
+
+// -----------------------------------------------------------------------------
+// This file contains all application-wide Sass variables.
+// -----------------------------------------------------------------------------
+
+/// Regular font family
+$font-opensans: 'Open Sans';
+$font-helvetica: 'helvetica-lt-pro', sans-serif;
+$font-EBGaramond-MediumItalic: 'EBGaramond-MediumItalic';
+$font-TimesNewRoman: 'TimesNewRoman', "Times New Roman", Times, Georgia, serif;
+
+// font-family: "helvetica-lt-pro", sans-serif;
+// font-weight: 400;
+// font-style: normal;
+// font-family: "helvetica-lt-pro", sans-serif;
+// font-weight: 400;
+// font-style: italic;
+// font-family: "helvetica-lt-pro", sans-serif;
+// font-weight: 700;
+// font-style: normal;
+// font-family: "helvetica-lt-pro", sans-serif;
+// font-weight: 700;
+// font-style: italic;
+
+/// @type List
+$text-font-stack: $font-helvetica, 'Helvetica Neue Light', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif !default;
+// $text-font-stack: 'TimesNewRoman', "Times New Roman", Times, Georgia, serif;
+
+/// Code (monospace) font family
+/// @type List
+$code-font-stack: 'Courier New', 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Monaco', monospace !default;
+
+
+
+/// Copy text color
+/// @type Color
+$text-color: #713377 !default;
+
+/// @type Color
+$brand-color: #713377 !default;
+$brand-light: #A077A4 !default;
+$brand-secondary: #8C81CD !default;
+
+$bg-dark: #713377;
+$bg-light: #F7EAFF;
+
+
+/// Light grey
+/// @type Color
+$light-grey: #EDEDED !default;
+
+/// Medium grey
+/// @type Color
+$mid-grey: #999 !default;
+
+/// Dark grey
+/// @type Color
+$dark-grey: #444 !default;
+
+/// Relative or absolute URL where all assets are served from
+/// @type String
+/// @example scss - When using a CDN
+///   $base-url: 'http://cdn.example.com/assets/';
+$base-url: '../assets/' !default;

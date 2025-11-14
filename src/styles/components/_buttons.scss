@@ -1,0 +1,46 @@
+//main: ../main.scss
+
+// -----------------------------------------------------------------------------
+// This file contains all styles related to the button component.
+// -----------------------------------------------------------------------------
+
+
+.btn-large {
+    font-size: 24px !important;
+    padding: 6px 30px !important;
+
+    @media (max-width: 991px) {
+        font-size: 20px !important;
+        padding: 6px 25px !important;
+    }
+}
+
+
+.btn-line-white {
+    padding: 6px 20px;
+    color: #fff;
+    font-weight: 700;
+    border-radius: 50px;
+    border: 2px solid #fff;
+
+    &:hover {
+        color: #fff;
+        background-color: $brand-color;
+    }
+}
+
+.btn-line-brand {
+    padding: 6px 20px;
+    color: $brand-color;
+    font-weight: 700;
+    border-radius: 50px;
+    border: 2px solid  $brand-color;
+
+    &:hover {
+        color: #fff;
+        background-color: $brand-color;
+    }
+}
+
+
+

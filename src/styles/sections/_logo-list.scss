@@ -1,0 +1,28 @@
+.logo-list {
+  
+  .logo-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .item {
+    text-align: center;
+    padding-right: 15px;
+
+    &:last-child {
+      padding-right: 0;
+    }
+
+    @media (max-width: 991px) {
+      width: 33.33%;
+      padding-bottom: 20px;
+    }
+
+    @media (max-width: 767px) {
+      width: 50%;
+      padding-bottom: 20px;
+    }
+  }
+}

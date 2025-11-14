@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <meta name="description" content="">
+  <meta name="author" content="">
+  <meta name="format-detection" content="telephone=no">
+
+  <title>Modular Gulp Template</title>
+
+  <link rel="icon" href="./assets/images/favicon.ico">
+  <link rel="stylesheet" href="https://use.typekit.net/qhl4zoq.css">
+  <link rel="stylesheet" type="text/css" href="./styles/main.min.css">
+  <!--[if lte IE 9]>
+    <link href="stylesheets/non-responsive.css" rel="stylesheet" />
+  <![endif]-->
+
+  <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+  <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+  <![endif]-->
+</head>
+
+<body>
+  <!--[if lt IE 9]>
+    <div id="browser-notification" class="alert alert-danger">
+      <div class="container">
+        We are sorry but it looks like your <a href="http://www.whatbrowser.org/intl/en_us/" target=_blank>browser</a> doesn't support our website features. In order to get the full experience please download a new version of <a title="Download Chrome" href="http://www.google.com/chrome/" target=_blank>Chrome</a>, <a title="Download Safari" href="http://www.apple.com/safari/download/" target=_blank>Safari</a>, <a title="Download Firefox" href="http://www.mozilla.com/firefox/" target=_blank>Firefox</a>, or <a title="Download Internet Explorer" href="http://www.microsoft.com/windows/internet-explorer/default.aspx" target=_blank>Internet Explorer</a>.
+      </div>
+    </div>
+  <![endif]-->
+
+  <header>
+
+  <nav class="navbar navbar-expand-lg py-3">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="./assets/images/logo-nav.png" alt="Sydney Interventional Radiology Logo" class="mr-2">
+      </a>
+      <div class="navbar-collapse">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">ABOUT US</a></li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link" href="/platforms.html" id="navbarDropdown">
+                Resources
+              </a>
+              <a class="dropdown-toggle" href="#" id="dropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="21" viewBox="0 0 21 21" fill="none">
+                  <path d="M4.32982 9.48485C3.52339 8.67842 4.09453 7.29956 5.23499 7.29956L15.3472 7.29956C16.4877 7.29956 17.0588 8.67842 16.2524 9.48484L11.1963 14.541C10.6964 15.0409 9.88583 15.0409 9.38592 14.5409L4.32982 9.48485Z" fill="#713377"/>
+                </svg>
+              </a>
+              <div class="dropdown-menu box-style" aria-labelledby="navbarDropdown">
+                  <a class="dropdown-item" href="#">Wordpress</a>
+                  <a class="dropdown-item" href="#">Joomla</a>
+                  <a class="dropdown-item" href="#">Drupal</a>
+
+
+                  <a class="dropdown-item dropdown-submenu" href="#">
+                    Shopify
+                    <span href="#" id="shopifyDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="21" viewBox="0 0 21 21" fill="none">
+                        <path d="M4.32982 9.48485C3.52339 8.67842 4.09453 7.29956 5.23499 7.29956L15.3472 7.29956C16.4877 7.29956 17.0588 8.67842 16.2524 9.48484L11.1963 14.541C10.6964 15.0409 9.88583 15.0409 9.38592 14.5409L4.32982 9.48485Z" fill="#713377"/>
+                      </svg>
+                    </span>
+                  </a>
+
+
+                  <div class="dropdown-menu" aria-labelledby="shopifyDropdown">
+                    <a class="dropdown-item" href="#">Apps</a>
+                    <a class="dropdown-item" href="#">Themes</a>
+                    <a class="dropdown-item" href="#">SEO Plugins</a>
+                  </div>
+                  <a class="dropdown-item" href="#">Magento</a>
+              </div>
+            </li>
+
+          <li class="nav-item"><a class="nav-link" href="#">NEWS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">HOW TO REFER</a></li>
+        </ul>
+      </div>
+
+      <div class="d-flex align-items-center ml-md-3 header-cta">
+        <a href="#" class="btn btn-line-brand">CONTACT US</a>
+        <a href="tel:02-9480-8728" class="tel-nav">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+          <rect x="0.65625" y="0.681641" width="14.8643" height="14.8643" fill="url(#pattern0_37_1360)"/>
+          <defs>
+          <pattern id="pattern0_37_1360" patternContentUnits="objectBoundingBox" width="1" height="1">
+          <use xlink:href="#image0_37_1360" transform="scale(0.0111111)"/>
+          </pattern>
+          <image id="image0_37_1360" width="90" height="90" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFoAAABaCAYAAAA4qEECAAAACXBIWXMAAAsTAAALEwEAmpwYAAAE/UlEQVR4nO2cW2gdRRjHp97wijcUK/rgpSIFtRKT832bxCCIVRQRJEVD0/3mJB5tst+3icUHXzwKvhSxWPFJBC8VRS19UCoKhQqK1QcVLw+C1yhFsRfEW1ttE5ltolATs2f3bGd2z/xgHs/Z+f/PnG9nvvlmlPJ4PB6Px+PxeDyeTqHR1Tg+RB7WwG8Q8i5C3kMoz4/28AW2+1YZ6gHfQMBfaZSZIxuBfLsa7znXdh9LTVM1jyHkDRplej6T9VwDftF2X0vL4PLmCQS8+X8Nxn/aNAVRv+0+l47BwcFjCeWllCbPHA4h/GlzoHmc7b6XCkJe34rJeq7VeK3tvpeGOkY3LxqTF267R2DyLNsanKfR1TiZUL7OaPLM7CzkCds6nIeA789jsk5mIHKQYPwK21ocn2XIztxGo2m83bYeZyGMV7bHZJmbW6+yrclJNPBjbTZ6ysR827qcg5DfbqvRKDOE8pBtXc6hUX5ot9EaZN9oT3SRbW1OQSD72240JivGzba1OYVG/qMIo3USQuKVtvU5g1nVFWW0Bv7M50FmIZT3CzMakxAyancoOQIBbyrSaA28zbZGJ9DI48WOaPnQtkYnGO4ev6zgEf2kbY3OkDdzpxeOz3/pHl5uW58zaOQHCzEaeYNtbU5B19x7oUlzttnkHxtdjdNta3MODby1nUaHyMO2NTkJIQdtNPodpdQS25qchUDezD/LkINhEK+wrcVpwl6GNsTmp2zrKAUE8kKu2AxRr20NpaDRP7GUUH7OavSoz0OnJwTmrEbXa/GtBY6DSpaGZcrqEfC75vO2NZSGNQFfQsC/ZHwhrrfd/1IRBvFdOV6M2nb/S4VGfjnjfHrfCEQ9tvtfGoa7x8/WyN9kCyHyvZnF2NZQGnRvdBWh/J4xhHwy1Lf2TNsaSgOBDGWO1yA7Vl+57hTbGkqDRnk0q9kE/JrfEU+JMcocg9NZzUZ+1mf1UlIP7jvNbLjmmPY97s1OSaN/YmnWmchsGNlkDoqmfV5HMwKTlxLIT3liti/vTYmuSV+e2j1TMhwOxGcUOyQqgq5FN2nkAznM/rgejJ+f5dnmzAyhPG1q/MyxDpMyqPTMJsT4NkL5M3sYkZ2tLNfNv4BANiZ1I/8NSZ+bH19VlXogt88nvAWz9xNIuMhjlmiI15hShjTvAN03cbGqIgQSEvKhHFM/Y/jG+fLZdeSrze56a9/HB8z3jQ2MnaqqBkF0d16zzZI9CUc1WVYP+DqN/EyuAh/gqUqeFiOQoTxhpKhGKG+ZBJmqEhp4VZ4XZHFm8yEN8pzu43NUVdAot5gNANvmLhCe9hJKXJn9zRD4xiIPJOU3nD+qY3ytqsoKkpD3WDd14TZtri2qxB1RIUaX50lEHaXRPVWJ288ah7N+H1g3dJHMoqpKPlvn2Dwo3GjkXapSOzWYfVus4LZbVY0Q5Q6N/JsD5v7bgLeqKhIG8Qq3XpLRnarKRTqEvMW2yYT8RaXz2XMkKVCQXy0ZPW3uYlWdAtVkGSG/d/RjszyiOrI+GyTKc/KgpZAB8oq5+FZ1KmH32HlJpi37DZNp4vKWcCA80bZWJxiBqIdQXm93TCaUhzt6JC9yPO/VvMepzeXj/hqiFJjEjwZ+QIN82ZrJ/J1GWTcIkyeleY7nyIoplLEkloPsSHbIQfYmLTGWtyfLfYiu92VoHo/H4/F4PB6Px+PxeDxqXv4GII2gjzK3vjEAAAAASUVORK5CYII="/>
+          </defs>
+          </svg>
+          02-9480-8728</a>
+      </div>
+
+      <button class="navbar-toggler custom-toggler" type="button">
+        <span class="bar bar-1"></span>
+        <span class="bar bar-2"></span>
+        <span class="bar bar-3"></span>
+      </button>
+    </div>
+  </nav>
+
+  </header>
+
+  <main>
+
+    <!-- small-padding -->
+    <section class="banner" style="background-image: url(./assets/images/bg.png);">
+      <div class="container">
+        <div class="content">
+          <h1 class="small">World Class Interventional Radiology Treatment for Our Patients</h1>
+          <div class="description">
+            <p>A medical procedure where a tissue sample is taken from the lungs to be examined under a microscope for signs of disease, including cancer.</p>
+            <!-- <ul>
+              <li><span class="icon"><img src="./assets/images/phone.png"></span>02 9480 8728</li>
+              <li><span class="icon"><img src="./assets/images/phone.png"></span>02 9480 8728</li>
+              <li><span class="icon"><img src="./assets/images/phone.png"></span>02 9480 8728</li>
+            </ul> -->
+          </div>
+          <div class="banner-cta">
+            <a href="#" class="btn btn-line-white">About Us</a>
+            <a href="#" class="btn btn-line-white">What We Do</a>
+          </div>
+          <div class="icons">
+            <img src="https://sirstg.wpenginepowered.com/wp-content/uploads/2025/07/rpa-1-2.png">
+            <img src="https://sirstg.wpenginepowered.com/wp-content/uploads/2025/07/rpa-1-2.png">
+          </div>
+        </div>
+        <!-- <div class="content-video">
+          <div class="text">
+            <h1>Genicular Artery</h1>
+            <div class="description">
+              <p>A medical procedure where a tissue sample is taken from the lungs to be examined under a microscope for signs of disease, including cancer.</p>
+            </div>
+            <div class="banner-cta">
+              <a href="#" class="btn btn-line-white">About Us</a>
+              <a href="#" class="btn btn-line-white">What We Do</a>
+            </div>
+          </div>
+          <div class="video">
+            <div class="video-wrapper">
+              <iframe src="https://www.youtube.com/embed/a3ICNMQW7Ok?si=NmtL5jD7wp5t_6y9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div> -->
+
+      </div>
+    </section>
+
+    <!-- <section class="news-blogs">
+      <div class="container">
+
+        <div class="filter-date mb-5 pb-3">
+          <div class="row">
+            <div class="col-md-4 text-center">
+              <a href="#" class="btn btn-line-brand btn-large mt-2">2015 - Present</a>
+            </div>
+            <div class="col-md-4 text-center">
+              <a href="#" class="btn btn-line-brand btn-large mt-2">2013 - 2014</a>
+            </div>
+            <div class="col-md-4 text-center">
+              <a href="#" class="btn btn-line-brand btn-large mt-2">2011 - 2012</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="news">
+
+          <div class="top-panel">
+            <h2>Latest News</h2>
+            <div class="controls">
+              <a href="#" class="prev">01</a>  |  <a href="#" class="next">02</a>
+            </div>
+          </div>
+
+          <div class="news-wrapper">
+
+            <div class="item">
+              <a href="#">
+                <div class="image-wrapper">
+                  <img src="./assets/images/blogs.png" class="img-absolute">
+                </div>
+                <div class="title">
+                  UAE for Adenomyosis Audit Paper Presented in Vancouver Presented in Vancouver
+                </div>
+                <div class="content">
+                  The clinical audit result by Dr Eisen Liang and Dr Bevan Brown on using UAE to treat uterine adenomyosis was presented in Vancouver at the Society of Interventional Radiology Meeting...
+                </div>
+                <a href="#" class="readmore">Read More</a>
+              </a>
+            </div>
+
+            <div class="item">
+              <a href="#">
+                <div class="image-wrapper">
+                  <img src="./assets/images/blogs.png" class="img-absolute">
+                </div>
+                <div class="title">
+                  UAE for Adenomyosis Audit Paper Presented in Vancouver Presented in Vancouver
+                </div>
+                <div class="content">
+                  The clinical audit result by Dr Eisen Liang and Dr Bevan Brown on using UAE to treat uterine adenomyosis was presented in Vancouver at the Society of Interventional Radiology Meeting...
+                </div>
+                <a href="#" class="readmore">Read More</a>
+              </a>
+            </div>
+
+            <div class="item">
+              <a href="#">
+                <div class="image-wrapper">
+                  <img src="./assets/images/blogs.png" class="img-absolute">
+                </div>
+                <div class="title">
+                  UAE for Adenomyosis Audit Paper Presented in Vancouver Presented in Vancouver
+                </div>
+                <div class="content">
+                  The clinical audit result by Dr Eisen Liang and Dr Bevan Brown on using UAE to treat uterine adenomyosis was presented in Vancouver at the Society of Interventional Radiology Meeting...
+                </div>
+                <a href="#" class="readmore">Read More</a>
+              </a>
+            </div>
+            
+          </div>
+
+        </div>
+
+        <div class="blogs">
+
+          <div class="top-panel">
+            <h2>Blog Articles</h2>
+            <div class="controls">
+              <a href="#" class="prev">01</a>  |  <a href="#" class="next">02</a>
+            </div>
+          </div>
+
+          <div class="news-wrapper">
+
+            <div class="item">
+              <a href="#">
+                <div class="image-wrapper">
+                  <img src="./assets/images/blogs.png" class="img-absolute">
+                </div>
+                <div class="title">
+                  UAE for Adenomyosis Audit Paper Presented in Vancouver Presented in Vancouver
+                </div>
+                <div class="content">
+                  The clinical audit result by Dr Eisen Liang and Dr Bevan Brown on using UAE to treat uterine adenomyosis was presented in Vancouver at the Society of Interventional Radiology Meeting...
+                </div>
+                <a href="#" class="readmore">Read More</a>
+              </a>
+            </div>
+
+            <div class="item">
+              <a href="#">
+                <div class="image-wrapper">
+                  <img src="./assets/images/blogs.png" class="img-absolute">
+                </div>
+                <div class="title">
+                  UAE for Adenomyosis Audit Paper Presented in Vancouver Presented in Vancouver
+                </div>
+                <div class="content">
+                  The clinical audit result by Dr Eisen Liang and Dr Bevan Brown on using UAE to treat uterine adenomyosis was presented in Vancouver at the Society of Interventional Radiology Meeting...
+                </div>
+                <a href="#" class="readmore">Read More</a>
+              </a>
+            </div>
+
+            <div class="item">
+              <a href="#">
+                <div class="image-wrapper">
+                  <img src="./assets/images/blogs.png" class="img-absolute">
+                </div>
+                <div class="title">
+                  UAE for Adenomyosis Audit Paper Presented in Vancouver Presented in Vancouver
+                </div>
+                <div class="content">
+                  The clinical audit result by Dr Eisen Liang and Dr Bevan Brown on using UAE to treat uterine adenomyosis was presented in Vancouver at the Society of Interventional Radiology Meeting...
+                </div>
+                <a href="#" class="readmore">Read More</a>
+              </a>
+            </div>
+            
+          </div>
+
+        </div>
+
+      </div>
+    </section> -->
+
+    <section class="our-team">
+      <div class="container">
+
+        <div class="our-team-wrapper">
+          <div class="text-center">
+            <h2>Our Team</h2>
+            <div class="ticker">Meet Our Doctors</div>
+          </div>
+          <div class="teams mt-5">
+
+            <div class="item" data-toggle="modal" data-target="#teammodal1">
+              <div class="image-wrapper">
+                <img src="./assets/images/doc.png" class="img-absolute">
+                <img src="./assets/images/modal.png" class="corner">
+                <div class="gradient"></div>
+              </div>
+              <div class="name">Dr. Eisen Liang</div>
+              <div class="position">MBBS (UNSW Hons1) FRCR FRANZCR</div>
+
+              <div class="modal fade team-modal" id="teammodal1">
+                <div class="modal-dialog modal-dialog-centered" role="document">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                      </button>
+                    </div>
+                    <div class="modal-body">
+                      <div class="info">
+                        <div class="modal-image-wrapper">
+                          <img src="./assets/images/doc2.png" class="img-absolute">
+                        </div>
+                        <div class="modal-name">Dr. Eisen Liang</div>
+                        <div class="modal-position">MBBS (UNSW Hons1)<br>
+                        FRCR FRANZCR</div>
+                      </div>
+                      <div class="text">
+                        <p>Dr Liang graduated with first class honours from UNSW in 1988. After his internship and residency at Westmead Hospital, he started his radiology career in Hong Kong in 1990. He was appointed lecturer in radiology at the Chinese University of Hong Kong in the Prince of Wales Hospital in 1994. He was awarded the fellowship of the Royal College of Radiologists (London) in 1995 and the fellowship of the Royal Australian and New Zealand College of Radiologists in 1996. He was a partner with Castlereagh Imaging from 1999 to 2004, practising in Hong Kong and Sydney.</p>
+                        <p>Dr Liang graduated with first class honours from UNSW in 1988. After his internship and residency at Westmead Hospital, he started his radiology career in Hong Kong in 1990. He was appointed lecturer in radiology at the Chinese University of Hong Kong in the Prince of Wales Hospital in 1994. He was awarded the fellowship of the Royal College of Radiologists (London) in 1995 and the fellowship of the Royal Australian and New Zealand College of Radiologists in 1996. He was a partner with Castlereagh Imaging from 1999 to 2004, practising in Hong Kong and Sydney.</p>
+                        <p>Dr Liang graduated with first class honours from UNSW in 1988. After his internship and residency at Westmead Hospital, he started his radiology career in Hong Kong in 1990. He was appointed lecturer in radiology at the Chinese University of Hong Kong in the Prince of Wales Hospital in 1994. He was awarded the fellowship of the Royal College of Radiologists (London) in 1995 and the fellowship of the Royal Australian and New Zealand College of Radiologists in 1996. He was a partner with Castlereagh Imaging from 1999 to 2004, practising in Hong Kong and Sydney.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="item">
+              <div class="image-wrapper">
+                <img src="./assets/images/doc.png" class="img-absolute">
+                <img src="./assets/images/modal.png" class="corner">
+              </div>
+              <div class="name">Dr. Eisen Liang</div>
+              <div class="position">MBBS (UNSW Hons1) FRCR FRANZCR</div>
+            </div>
+
+            <div class="item">
+              <div class="image-wrapper">
+                <img src="./assets/images/doc.png" class="img-absolute">
+                <img src="./assets/images/modal.png" class="corner">
+              </div>
+              <div class="name">Dr. Eisen Liang</div>
+              <div class="position">MBBS (UNSW Hons1) FRCR FRANZCR</div>
+            </div>
+
+            <div class="item">
+              <div class="image-wrapper">
+                <img src="./assets/images/doc.png" class="img-absolute">
+                <img src="./assets/images/modal.png" class="corner">
+              </div>
+              <div class="name">Dr. Eisen Liang</div>
+              <div class="position">MBBS (UNSW Hons1) FRCR FRANZCR</div>
+            </div>
+
+            <div class="item">
+              <div class="image-wrapper">
+                <img src="./assets/images/doc.png" class="img-absolute">
+                <img src="./assets/images/modal.png" class="corner">
+              </div>
+              <div class="name">Dr. Eisen Liang</div>
+              <div class="position">MBBS (UNSW Hons1) FRCR FRANZCR</div>
+            </div>
+
+            <div class="item">
+              <div class="image-wrapper">
+                <img src="./assets/images/doc.png" class="img-absolute">
+                <img src="./assets/images/modal.png" class="corner">
+              </div>
+              <div class="name">Dr. Eisen Liang</div>
+              <div class="position">MBBS (UNSW Hons1) FRCR FRANZCR</div>
+            </div>
+
+            <div class="item">
+              <div class="image-wrapper">
+                <img src="./assets/images/doc.png" class="img-absolute">
+                <img src="./assets/images/modal.png" class="corner">
+              </div>
+              <div class="name">Dr. Eisen Liang</div>
+              <div class="position">MBBS (UNSW Hons1) FRCR FRANZCR</div>
+            </div>
+
+            <div class="item">
+              <div class="image-wrapper">
+                <img src="./assets/images/doc.png" class="img-absolute">
+                <img src="./assets/images/modal.png" class="corner">
+              </div>
+              <div class="name">Dr. Eisen Liang</div>
+              <div class="position">MBBS (UNSW Hons1) FRCR FRANZCR</div>
+            </div>
+
+            <div class="item">
+              <div class="image-wrapper">
+                <img src="./assets/images/doc.png" class="img-absolute">
+                <img src="./assets/images/modal.png" class="corner">
+              </div>
+              <div class="name">Dr. Eisen Liang</div>
+              <div class="position">MBBS (UNSW Hons1) FRCR FRANZCR</div>
+            </div>
+
+            <div class="item">
+              <div class="image-wrapper">
+                <img src="./assets/images/doc.png" class="img-absolute">
+                <img src="./assets/images/modal.png" class="corner">
+              </div>
+              <div class="name">Dr. Eisen Liang</div>
+              <div class="position">MBBS (UNSW Hons1) FRCR FRANZCR</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="our-team-wrapper">
+          <div class="text-center">
+            <div class="ticker">Meet Our Office Staff</div>
+          </div>
+          <div class="teams mt-5">
+            <div class="item">
+              <div class="image-wrapper">
+                <img src="./assets/images/doc.png" class="img-absolute">
+                <img src="./assets/images/modal.png" class="corner">
+              </div>
+              <div class="name">Dr. Eisen Liang</div>
+              <div class="position">MBBS (UNSW Hons1) FRCR FRANZCR</div>
+            </div>
+            <div class="item">
+              <div class="image-wrapper">
+                <img src="./assets/images/doc.png" class="img-absolute">
+                <img src="./assets/images/modal.png" class="corner">
+              </div>
+              <div class="name">Dr. Eisen Liang</div>
+              <div class="position">MBBS (UNSW Hons1) FRCR FRANZCR</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-5">
+          <a href="#" class="btn btn-line-brand btn-large mt-5">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="mission">
+      <div class="container">
+        <div class="text-center">
+          <h2>Our Mission Statement</h2>
+          <div class="ticker">World Class IR Practice through R.I.C.E</div>
+        </div>
+
+        <div class="content-wrapper mt-5">
+          <div class="item">
+            <img src="./assets/images/lab.png">
+            <div class="title">Research</div>
+            <p>to stay at the forefront of our field</p>
+          </div>
+          <div class="item">
+            <img src="./assets/images/lab.png">
+            <div class="title">Research</div>
+            <p>to stay at the forefront of our field</p>
+          </div>
+          <div class="item">
+            <img src="./assets/images/lab.png">
+            <div class="title">Collaboration</div>
+            <p>to stay at the forefront of our field</p>
+          </div>
+          <div class="item">
+            <img src="./assets/images/lab.png">
+            <div class="title">Research</div>
+            <p>to stay at the forefront of our field</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="vision">
+      <div class="container">
+        <div class="text-center">
+          <h2>Our Mission Statement</h2>
+          <div class="ticker">World Class IR Practice through R.I.C.E</div>
+        </div>
+
+        <div class="content-wrapper mt-5">
+          <div class="item">
+            <div class="icon">
+              <img src="./assets/images/icon.png">
+            </div>
+            <div class="content">
+              <div class="title">Research</div>
+              <p>Together like-minded interventionists to share a practice facility to enhance clinical IR service provision.</p>
+            </div>
+          </div>
+          <div class="item">
+            <div class="icon">
+              <img src="./assets/images/icon.png">
+            </div>
+            <div class="content">
+              <div class="title">Research</div>
+              <p>Together like-minded interventionists to share a practice facility to enhance clinical IR service provision.</p>
+            </div>
+          </div>
+          <div class="item">
+            <div class="icon">
+              <img src="./assets/images/icon.png">
+            </div>
+            <div class="content">
+              <div class="title">Research</div>
+              <p>Together like-minded interventionists to share a practice facility to enhance clinical IR service provision.</p>
+            </div>
+          </div>
+          <div class="item">
+            <div class="icon">
+              <img src="./assets/images/icon.png">
+            </div>
+            <div class="content">
+              <div class="title">Research</div>
+              <p>Together like-minded interventionists to share a practice facility to enhance clinical IR service provision.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="accordions">
+      <div class="container">
+
+        <div id="accordion" class="accordion-items">
+          <div class="card box-style">
+            <div class="card-header">
+              <a href="#" class="mb-0" data-toggle="collapse" data-target="#collapse1" aria-expanded="false">
+                <span class="title">Health Check</span>
+              </a>
+            </div>
+            <div id="collapse1" class="collapse" data-parent="#accordion">
+              <div class="card-body">
+                <span>Understanding the health</span> of your website is important - often we don’t even know the vulnerabilities that already exists until its too late
+              </div>
+            </div>
+          </div>
+
+          <div class="card box-style">
+            <div class="card-header">
+              <a href="#" class="mb-0" data-toggle="collapse" data-target="#collapse2" aria-expanded="false">
+              <span class="title">Page Speed optimised</span>
+              </a>
+            </div>
+            <div id="collapse2" class="collapse" data-parent="#accordion">
+              <div class="card-body">
+                Understanding the health of your website is important - often we don’t even know the vulnerabilities that already exists until its too late
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center pb-5 mt-5">
+          <h2>Providing you the big picture and <span>health of your website</span></h2>
+          <a href="#" class="btn btn-line-brand btn-large mt-5">Get In Touch</a>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="clinic-locations">
+      <div class="container">
+
+        <div class="clinic-wrapper">
+          <div class="text-center pb-4">
+            <h2>Consulting Rooms</h2>
+          </div>
+          <div class="clinics">
+            <div class="item">
+              <img src="./assets/images/c1.png" class="img-fluid">
+              <div class="content">
+                <div class="title">SAN Clinic</div>
+                <div class="address">
+                  Suite 407, San Clinic <br>Sydney Adventist Hospital<br>185 Fox Valley Road, Wahroonga NSW<br>2076
+                </div>
+              </div>
+              <a href="#" class="btn btn-line-brand btn-large">Directions</a>
+            </div>
+            <div class="item">
+              <img src="./assets/images/c1.png" class="img-fluid">
+              <div class="content">
+                <div class="title">SAN Clinic</div>
+                <div class="address">
+                  Suite 407, San Clinic <br>Sydney Adventist Hospital<br>185 Fox Valley Road, Wahroonga NSW<br>2076
+                </div>
+              </div>
+              <a href="#" class="btn btn-line-brand btn-large">Directions</a>
+            </div>
+            <div class="item">
+              <img src="./assets/images/c1.png" class="img-fluid">
+              <div class="content">
+                <div class="title">Royal Australian and New Zealand College</div>
+                <div class="address">
+                  Suite 407, San Clinic <br>Sydney Adventist Hospital<br>185 Fox Valley Road, Wahroonga NSW<br>2076
+                </div>
+              </div>
+              <a href="#" class="btn btn-line-brand btn-large">Directions</a>
+            </div>
+            <div class="item">
+              <img src="./assets/images/c1.png" class="img-fluid">
+              <div class="content">
+                <div class="title">SAN Clinic</div>
+                <div class="address">
+                  Suite 407, San Clinic <br>Sydney Adventist Hospital<br>185 Fox Valley Road, Wahroonga NSW<br>2076
+                </div>
+              </div>
+              <a href="#" class="btn btn-line-brand btn-large">Directions</a>
+            </div>
+            <div class="item">
+              <img src="./assets/images/c1.png" class="img-fluid">
+              <div class="content">
+                <div class="title">SAN Clinic</div>
+                <div class="address">
+                  Suite 407, San Clinic <br>Sydney Adventist Hospital<br>185 Fox Valley Road, Wahroonga NSW<br>2076
+                </div>
+              </div>
+              <a href="#" class="btn btn-line-brand btn-large">Directions</a>
+            </div>
+          </div>
+        </div>
+        <div class="clinic-wrapper">
+          <div class="text-center pb-4">
+            <h2>Procedural Locations</h2>
+          </div>
+          <div class="clinics">
+            <div class="item">
+              <div class="image-wrapper">
+                <img src="./assets/images/c1.png" class="img-fluid">
+              </div>
+              <div class="content">
+                <div class="title">SAN Clinic</div>
+                <div class="address">
+                  Suite 407, San Clinic <br>Sydney Adventist Hospital<br>185 Fox Valley Road, Wahroonga NSW<br>2076
+                </div>
+              </div>
+              <a href="#" class="btn btn-line-brand btn-large">Directions</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="case-grid">
+      <div class="container">
+        <div class="case-wrapper">
+
+          <div class="case-card">
+            <h3>Elective Cases</h3>
+            <p>Please send us referral with patient’s contact via email <a href="mailto:info@sir.net.au">info@sir.net.au</a> or fax <a href="tel:0295205320">02 9520 5320</a>. We will call and liaise with patient.</p>
+          </div>
+
+          <div class="case-card">
+            <h3>Hospital In-Patients</h3>
+            <p>Please fax referral to San Radiology <a href="tel:0294809845">02 9480 9845</a> and the ward will be notified of booking.</p>
+          </div>
+
+          <div class="case-card">
+            <h3>In-Hour Emergency Cases</h3>
+            <p>Please fax referral to San Radiology <a href="tel:0294809845">02 9480 9845</a> and call Ext. 9821 (Angiography Suite) or San Radiology Team Leader <a href="tel:0429012851">0429 012 851</a>.</p>
+          </div>
+
+          <div class="case-card">
+            <h3>After Hour Emergency Cases</h3>
+            <p>
+              Please contact On-Call Radiologist and fax referral to San Radiology <a href="tel:0294809845">02 9480 9845</a>.<br />
+              On-Call Roster can be viewed through the San Pulse Intranet.
+            </p>
+            <p>
+              Please be advised that all E.D. patients scheduled for procedures must be admitted as Hospital In-Patient under Sydney IR or another clinician, in order to receive “gap covering” benefit from health funds.
+            </p>
+          </div>
+
+          <div class="case-card">
+            <h3>Sydney IR consulting rooms at Suite 407 San Clinic</h3>
+            <p>
+              The office will be open from 9am to 5pm. Please email <a href="mailto:info@sir.net.au">info@sir.net.au</a>, fax <a href="tel:0295205320">02 9520 5320</a>, or ask the patient to bring their referral letter/form with relevant scans to our office.
+            </p>
+            <p>
+              If the office is unattended after hours, please leave referral and relevant scans at San Radiology Reception, Level 3, Sydney Adventist Hospital.
+            </p>
+          </div>
+
+          <div class="case-card">
+            <h3>Useful Contacts</h3>
+            <ul>
+              <li>In-Patient I.R. Booking – Ext 9850</li>
+              <li>San Radiology Team Leader – <a href="tel:0429012851">0429 012 851</a></li>
+              <li>Angio Control Room – Ext 9821</li>
+              <li>CT I.R. Room – Ext 4325</li>
+              <li>Elective Case for Sydney I.R. – <a href="tel:0294808728">02 9480 8728</a></li>
+              <li>Sydney I.R. fax number – <a href="tel:0295205320">02 9520 5320</a></li>
+              <li>San Radiology fax number – <a href="tel:0294809845">02 9480 9845</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bottom-cta text-center">
+          <a href="#" class="btn btn-large btn-line-brand">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="hover-box center">
+      <div class="container">
+        <div class="hover-wrapper">
+
+          <div class="item">
+            <a href="#">
+              <img src="./assets/images/card-service.png">
+              <div class="content">
+                <div class="title">Chemoembolisation TACE<img src="./assets/images/hover-icon.png" class="hover-icon"></div>
+                <div class="text">Meet the team of specialist Interventional Radiologists dedicated to delivering world-class treatment.Meet the team of specialist Interventional Radiologists dedicated to delivering world-class treatment.<br><img src="./assets/images/hover-icon.png" class="hover-icon"></div>
+              </div>
+            </a>
+          </div>
+
+          <div class="item">
+            <img src="./assets/images/card-service.png">
+            <div class="content">
+              <div class="title"><span>About Us</span><img src="./assets/images/hover-icon.png" class="hover-icon"></div>
+              <div class="text">Meet the team of specialist Interventional Radiologists dedicated to delivering world-class treatment.Meet the team of specialist Interventional Radiologists dedicated to delivering world-class treatment.<br><img src="./assets/images/hover-icon.png" class="hover-icon"></div>
+            </div>
+          </div>
+          <div class="item">
+            <img src="./assets/images/card-service.png">
+            <div class="content">
+              <div class="title"><span>About Us</span><img src="./assets/images/hover-icon.png" class="hover-icon"></div>
+              <div class="text">Meet the team of specialist Interventional Radiologists dedicated to delivering world-class treatment.Meet the team of specialist Interventional Radiologists dedicated to delivering world-class treatment.<br><img src="./assets/images/hover-icon.png" class="hover-icon"></div>
+            </div>
+          </div>
+          <div class="item">
+            <img src="./assets/images/card-service.png">
+            <div class="content">
+              <div class="title"><span>About Us</span><img src="./assets/images/hover-icon.png" class="hover-icon"></div>
+              <div class="text">Meet the team of specialist Interventional Radiologists dedicated to delivering world-class treatment.Meet the team of specialist Interventional Radiologists dedicated to delivering world-class treatment.<br><img src="./assets/images/hover-icon.png" class="hover-icon"></div>
+            </div>
+          </div>
+          <div class="item">
+            <img src="./assets/images/card-service.png">
+            <div class="content">
+              <div class="title"><span>About Us</span><img src="./assets/images/hover-icon.png" class="hover-icon"></div>
+              <div class="text">Meet the team of specialist Interventional Radiologists dedicated to delivering world-class treatment.Meet the team of specialist Interventional Radiologists dedicated to delivering world-class treatment.<br><img src="./assets/images/hover-icon.png" class="hover-icon"></div>
+            </div>
+          </div>
+          <div class="item">
+            <img src="./assets/images/card-service.png">
+            <div class="content">
+              <div class="title"><span>About Us</span><img src="./assets/images/hover-icon.png" class="hover-icon"></div>
+              <div class="text">Meet the team of specialist Interventional Radiologists dedicated to delivering world-class treatment.Meet the team of specialist Interventional Radiologists dedicated to delivering world-class treatment.<br><img src="./assets/images/hover-icon.png" class="hover-icon"></div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center pt-5">
+          <a href="#" class="btn btn-large btn-line-brand">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="text-and-image reverse">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6">
+            <h2>What is Pelvic Congestion Syndrome (PCS)?</h2>
+            <div class="content">
+              <p>PCS is a cause of chronic pelvic pain in women. It is usually a dull ache deep in the pelvis that is worst after being in upright positions (sitting, standing, walking and running), or after activities involving Valsalva (weight lifting, singing). Women in certain professions are more likely to be affected, such as shopkeepers, teachers, gym instructors and singers. The pain might radiate to the back and down the thighs. The pain may worsen leading up to menstrual period. Lying down might provide some relief of the pain.</p>
+              <p>Some women may have pain during or after sexual intercourse and when there is a full bladder or bowel.Women with PCS often had multiple pregnancies. Varicose veins may also be present in legs and genital region.</p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <!-- <div class="image-wrapper">
+              <img src="./assets/images/img1.png" alt="Uterine fibroids diagram" class="img-fluid">
+            </div> -->
+
+            <div class="box-wrapper">
+              <div class="box">
+                <div class="icon">
+                  <img src="./assets/images/kamay.png">
+                </div>
+                <div class="title">Patient information by SIRTEX</div>
+              </div>
+              <div class="box">
+                <div class="icon">
+                  <img src="./assets/images/kamay.png">
+                </div>
+                <div class="title">
+                  Clinician information by SIRTEX
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="text-and-full-image bg-light no-margin">
+      <div class="container">
+        <div class="content-wrapper">
+          <div class="image-wrapper">
+            <div class="absolute-wrapper">
+              <img src="https://sirstg.wpenginepowered.com/wp-content/uploads/2025/07/medical-professional-examining-xray-scans-monitor-symbolizing-healthcare-diagnostics-adva-1-17.png" alt="Uterine Fibroid Embolisation Diagram" class="img-fluid img-absolute">
+            </div>
+          </div>
+          <div class="text-block">
+            <div class="content base-width">
+              <h2>How do I prepare for an image guided injection?</h2>
+              <p>As you will be lying on your stomach during the procedure and will be uncomfortable if your stomach is too full, you should limit food intake to a light meal only, up to 2 hours before the procedure.
+You should also limit your fluid to sips of water only in the 2 hours prior to the procedure, and you should empty your bladder before you have the procedure.
+Please wear comfortable clothes and shoes that are easy to remove and leave jewellery at home.
+<br><br>
+If you are taking any blood thinning medications, they may need to be stopped prior to the procedure. You will be given specific instructions about when to stop and restart the medication. These drugs are usually prescribed to prevent stroke or heart attack, so it is very important that you do not stop taking them without clear instruction by your doctor or us. Aspirin is usually not stopped.
+<br><br>
+You will need to have someone take you home, as you are not allowed to drive immediately after the procedure. </p>
+              <a href="#" class="btn btn-line-brand btn-large mt-3">Get In Touch</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="logo-list">
+      <div class="container">
+        <div class="logo-wrapper">
+          <div class="item">
+              <img src="./assets/images/logo1.png" class="img-fluid">
+          </div>
+          <div class="item">
+              <img src="./assets/images/logo2.png" class="img-fluid">
+          </div>
+          <div class="item">
+              <img src="./assets/images/logo3.png" class="img-fluid">
+          </div>
+          <div class="item">
+              <img src="./assets/images/logo4.png" class="img-fluid">
+          </div>
+          <div class="item">
+              <img src="./assets/images/logo5.png" class="img-fluid">
+          </div>
+          <div class="item">
+              <img src="./assets/images/logo6.png" class="img-fluid">
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-wrapper">
+        <div class="footer-menu company-info">
+          <div class="logo-wrapper">
+            <img src="./assets/images/footer-logo.png">
+          </div>
+
+          <div class="address">
+            <div class="item">
+              <div class="icon">
+                <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                <rect width="23" height="23" fill="url(#pattern0_37_1092)"/>
+                <defs>
+                <pattern id="pattern0_37_1092" patternContentUnits="objectBoundingBox" width="1" height="1">
+                <use xlink:href="#image0_37_1092" transform="scale(0.0111111)"/>
+                </pattern>
+                <image id="image0_37_1092" width="90" height="90" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFoAAABaCAYAAAA4qEECAAAACXBIWXMAAAsTAAALEwEAmpwYAAAFgUlEQVR4nO2dS4hcVRCGj9Fg4iNGjboxCrqIwedKV74QH0FQo/gCcWMcd+JGiIISApLoyrgRs3AxiPGBiODGqGBECNEY48JXNEbHmelb1T0z7Uz6VI+B/FJ3RpAwM+nXqXNu9/2gYBhmuqv+rntudZ3Hda6kpKSkpKSkZGDxE1jrGY8KYasQ3hXGd55xWAiTnjCrlv8897sDQnhH/9YzHtH/je1/sgA4VQh3eMJOz/hVGOjG9DU84Q3JcDuAZW7Q8ZO4RBgvC2G0W3EXtbnX3q7v5QYNyXCZJ+zwjGYwgU/McsI/whhuVnGF63dQwZl5dhGOWQm8gODH9ENGDatcP9IgPCCEsVgCLzSkNDJsdP0CDuF0zaDowi5uwxjBSldk/Dgu1dJM4ot5suw+UNiysFnDeiGMRBeRWxZ7fDbDNa5INCq4QQgT0cXjtsWeaNRwvSsCsxVcWUiRec48oZ58ZjdquFgIf8YWS7rP7FG9v7hUq4u87xBbJO5RZjO+xxGscKnhGa/HFkd6L/ZrLrkvIwkIIwGsmeFelwKo4uygTSGObIS/QDgrts7OE16NLgYHt1eiitysYl3MBpFYdv4Il0cT2jPejC2C2Im9M950k04pJSCCGGV1lNo6nxlJQACxtW2mIus8nN6NEwgcpkYY1flNM6F1IjV60BzJMtxmJrTeGKIHzHFMvwHbCc34zTi4T4SxSctJnXdU00lWYTzpGbtNfSH8YrlEwCqonz3jxhY++JtUACu/tEsZXmhdQWQREOGLqSmsbtWveh3nCmGPSQIwHra4EW61yOSpNkT+v9iecMggCba40MyvhQsbSBW3dOqfDiMGQr/tQhO6ue8Zu7v10TM+Cyz0fhcaYfwROGOe6NrHKoYCJ8PvvVFzqSAYtZBBNKtY162P86VfyGSoutCEbiShB012fY3AGd10ofEMSV7oGlYFFtq70AgjS37oqGF9SB+FUXGh0Ro3cBCbuvVRqngqaEYTfuyNmksFQdgX+LL8tFsfPeHzwMmw14VGCLsMvrDc2ql/nnFzcP8Ib/VW1YUCIWwOHYhnHJ4ew5p2favXcV4vNhud1D/Csy40TcaG4BnDedbs0d5FOyIL4Usj3+4Mq7JzbibDRZ5w3CIgrw2iFvoeOtRYZPK8T8dnKrgwuNB5YIT9JpnD88Fp76KKIS3btM5Wy0u4KoYMbnwnZvPXzgrPeME0OE7HPOE5M6FnM1wdO2CJZHolOUv0EoodtFgb4Rtnjc/wWPTA2dZ0U7+50ACWD9QiGsoXzyx3MWgwnokuANtYk/G0i4V+wpbT/BLJPOGnaNn8H80q7hmAbN7gUkAYH8YWQ8LZ+y4VtAGkzfAEREFPjTD+9yjOdynRZNxt1QMRA8tjIdzlUsRiFZNYCc140aUKgFNMVjJxcPtAY3EFOM5nbwJioUP7CmM4wxUBTOIc61aq9MA842A7kw1JMD2OC3TjepFEnu5g+iwJdOmtXoqSgJBLGmFfcmVcJ2O2J3ycbCYTPirMmNzSkZiM7QmKvMN0O5sVnvC4ZxyNLjBjRvvprp9p6kZ9xsGIWfzDbAVXuUEAR7Ai0qGDw30zHrdDI8PG0KtT563SyHCfG2SmprA6P+s5nMjvFbY+DoFnPKSnnPdM4LkT0x+MHVeS+Ams7cmuL8K3hT1r1IrpMazpZlOmLpQvh4oWOUq4rpPT0nV/zSzh2lbfp8Tl85DbOhgyXirF6+w8vfE2hM769jj50Ahjk+Umo4EFwGktLTuLuVyrX/CM51uoNDbH9rM/yj1efLeu7mItfNM+FWSpmXXCrtj+9Q0Nwv2LCd1Xz1KJDUawUs/eX2Bsrhf+GSqpIYQthVpNVFQALFNh82e7EEZ0Z1j5CL2SkhLX3/wLutN4D0ggDZkAAAAASUVORK5CYII="/>
+                </defs>
+                </svg>
+              </div>
+              <div class="add">
+                Suite 407, San Clinic,
+                Sydney Adventist Hospital,
+                185 Fox Valley Road,
+                Wahroonga NSW 2076
+              </div>
+            </div>
+            <div class="item">
+              <div class="icon">
+                <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                <rect width="23" height="23" fill="url(#pattern0_37_1092)"/>
+                <defs>
+                <pattern id="pattern0_37_1092" patternContentUnits="objectBoundingBox" width="1" height="1">
+                <use xlink:href="#image0_37_1092" transform="scale(0.0111111)"/>
+                </pattern>
+                <image id="image0_37_1092" width="90" height="90" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFoAAABaCAYAAAA4qEECAAAACXBIWXMAAAsTAAALEwEAmpwYAAAFgUlEQVR4nO2dS4hcVRCGj9Fg4iNGjboxCrqIwedKV74QH0FQo/gCcWMcd+JGiIISApLoyrgRs3AxiPGBiODGqGBECNEY48JXNEbHmelb1T0z7Uz6VI+B/FJ3RpAwM+nXqXNu9/2gYBhmuqv+rntudZ3Hda6kpKSkpKSkZGDxE1jrGY8KYasQ3hXGd55xWAiTnjCrlv8897sDQnhH/9YzHtH/je1/sgA4VQh3eMJOz/hVGOjG9DU84Q3JcDuAZW7Q8ZO4RBgvC2G0W3EXtbnX3q7v5QYNyXCZJ+zwjGYwgU/McsI/whhuVnGF63dQwZl5dhGOWQm8gODH9ENGDatcP9IgPCCEsVgCLzSkNDJsdP0CDuF0zaDowi5uwxjBSldk/Dgu1dJM4ot5suw+UNiysFnDeiGMRBeRWxZ7fDbDNa5INCq4QQgT0cXjtsWeaNRwvSsCsxVcWUiRec48oZ58ZjdquFgIf8YWS7rP7FG9v7hUq4u87xBbJO5RZjO+xxGscKnhGa/HFkd6L/ZrLrkvIwkIIwGsmeFelwKo4uygTSGObIS/QDgrts7OE16NLgYHt1eiitysYl3MBpFYdv4Il0cT2jPejC2C2Im9M950k04pJSCCGGV1lNo6nxlJQACxtW2mIus8nN6NEwgcpkYY1flNM6F1IjV60BzJMtxmJrTeGKIHzHFMvwHbCc34zTi4T4SxSctJnXdU00lWYTzpGbtNfSH8YrlEwCqonz3jxhY++JtUACu/tEsZXmhdQWQREOGLqSmsbtWveh3nCmGPSQIwHra4EW61yOSpNkT+v9iecMggCba40MyvhQsbSBW3dOqfDiMGQr/tQhO6ue8Zu7v10TM+Cyz0fhcaYfwROGOe6NrHKoYCJ8PvvVFzqSAYtZBBNKtY162P86VfyGSoutCEbiShB012fY3AGd10ofEMSV7oGlYFFtq70AgjS37oqGF9SB+FUXGh0Ro3cBCbuvVRqngqaEYTfuyNmksFQdgX+LL8tFsfPeHzwMmw14VGCLsMvrDc2ql/nnFzcP8Ib/VW1YUCIWwOHYhnHJ4ew5p2favXcV4vNhud1D/Csy40TcaG4BnDedbs0d5FOyIL4Usj3+4Mq7JzbibDRZ5w3CIgrw2iFvoeOtRYZPK8T8dnKrgwuNB5YIT9JpnD88Fp76KKIS3btM5Wy0u4KoYMbnwnZvPXzgrPeME0OE7HPOE5M6FnM1wdO2CJZHolOUv0EoodtFgb4Rtnjc/wWPTA2dZ0U7+50ACWD9QiGsoXzyx3MWgwnokuANtYk/G0i4V+wpbT/BLJPOGnaNn8H80q7hmAbN7gUkAYH8YWQ8LZ+y4VtAGkzfAEREFPjTD+9yjOdynRZNxt1QMRA8tjIdzlUsRiFZNYCc140aUKgFNMVjJxcPtAY3EFOM5nbwJioUP7CmM4wxUBTOIc61aq9MA842A7kw1JMD2OC3TjepFEnu5g+iwJdOmtXoqSgJBLGmFfcmVcJ2O2J3ycbCYTPirMmNzSkZiM7QmKvMN0O5sVnvC4ZxyNLjBjRvvprp9p6kZ9xsGIWfzDbAVXuUEAR7Ai0qGDw30zHrdDI8PG0KtT563SyHCfG2SmprA6P+s5nMjvFbY+DoFnPKSnnPdM4LkT0x+MHVeS+Ams7cmuL8K3hT1r1IrpMazpZlOmLpQvh4oWOUq4rpPT0nV/zSzh2lbfp8Tl85DbOhgyXirF6+w8vfE2hM769jj50Ahjk+Umo4EFwGktLTuLuVyrX/CM51uoNDbH9rM/yj1efLeu7mItfNM+FWSpmXXCrtj+9Q0Nwv2LCd1Xz1KJDUawUs/eX2Bsrhf+GSqpIYQthVpNVFQALFNh82e7EEZ0Z1j5CL2SkhLX3/wLutN4D0ggDZkAAAAASUVORK5CYII="/>
+                </defs>
+                </svg>
+              </div>
+              <div class="add">
+                Suite 407, San Clinic,
+                Sydney Adventist Hospital,
+                185 Fox Valley Road,
+                Wahroonga NSW 2076
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-menu quick-links">
+          <div class="menu-head">
+            Quick Links
+            <img src="./assets/images/plus.png" class="dropdown">
+          </div>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li>What We Do</li>
+            <li>How to Refer</li>
+            <li>Contact Us</li>
+            <li>Contact Us</li>
+            <li>What We Do</li>
+          </ul>
+        </div>
+
+        <div class="footer-menu what-we-do">
+          <div class="menu-head">
+            Quick Links
+            <img src="./assets/images/plus.png" class="dropdown">
+          </div>
+          <ul>
+            <li>Home</li>
+            <li>Renal Artery Stenting</li>
+            <li>GAE for Knee Osteoarthrits</li>
+            <li>Contact Us</li>
+            <li>Renal Artery Stenting</li>
+            <li>Epidural and Foraminal Injections</li>
+            <li>Renal Artery Stenting</li>
+            <li>Renal Artery Stenting</li>
+            <li>Renal Artery Stenting</li>
+            <li>Renal Artery Stenting</li>
+            <li>Epidural and Foraminal Injections</li>
+          </ul>
+        </div>
+
+        <div class="footer-menu contact-us">
+          <div class="menu-head">
+            Contact Us
+          </div>
+
+          <div class="address">
+            <div class="item">
+              <div class="icon">
+                <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                <rect width="23" height="23" fill="url(#pattern0_37_1064)"/>
+                <defs>
+                <pattern id="pattern0_37_1064" patternContentUnits="objectBoundingBox" width="1" height="1">
+                <use xlink:href="#image0_37_1064" transform="scale(0.0111111)"/>
+                </pattern>
+                <image id="image0_37_1064" width="90" height="90" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFoAAABaCAYAAAA4qEECAAAACXBIWXMAAAsTAAALEwEAmpwYAAAD+0lEQVR4nO3cPYhcVRTA8fG7EQQVMYqNlSL40YhgoYgiWCgWIhYWgjYmipWgIiiJ2FiJRSqxEW0EtVErBcmHGBdBBA2IKCaZc2YTdpOZc2eV+JfrrEvIzhfre+/Mu3MO3G72nXd/nDnv496dTiciIiIiIiIiYqGDo1yWhOeSctiUflIocdhoboeSsAe4tFHkwSrXm/K9N0Jqeggrgx7XNVbJS4msW9jfNVLZQ+V598mqO/bu2qGT8I37RNV9HKod2pQzCzBRPEc2qB3ae5JpQUZAa0DjXYVR0eoPF61D/VGjR2tAu1dciorGHSlah/oDRo/WxRrxwKIBjXcVRkWrP1y0DvVHLapHm7CRlFUT/vJGLA9aOG7KKxvCbcDF+fjDVW42xbwhS4I+uLbGlWNzCG95Q5YBLRyftprcF641JXljth+6ywOz8piw3xuz3dDCV3Pl6XLjIl8YFx7alMfmziV86A3aWujTx7h63lx94XYT/vZGbR207WCZ3pTPvFHbBy2s7SDf096obYT+E7hw3lx5j5sJn3ijtg46KWyc4JZ58uRebsKX3qCthU7KM7NybHS51ZRfvTHbDv3etOMPujxqysAbsv3Qwslp+4vzBdMbsQxohWGPhydCK194IxYDnYQPJh6/y/3eiMVAmzJAuHxiDuFbb8gioNOMu4+h8pA3ZDHQpvzy36rKuDDlY2/MIqDT6EnxyYnQJ7khryF6g5YC/XP+d7qJuYQHTTjrjdp66DQab07LZ8rL3qhFQJtw1oS7p+YU9nrDth46jbB/4hRXzMB+bZ5FgM39IQGdJgEpn0+7C8lhyuMT34MIK6bck1/D5m9IEt43ZRgVrWOx35n1jRr2uCkpB877u3eBS87/7JkTXPNvjxd+i9ah2ypz7yzsXLUD5QUTjprwInDBjM9fNOzySH6PUtUaZKfuaORiI+yr7fx73GvCekDrVjt4O1diHdhVbM7pFFHRunUH8em0l087noPwRkDrNuwf8wWwYuh9Aa1jK/t0Ep6qCrqKlfVOSa0jbR8frf/BVf/n/Add7qpiT1+ncGiScMyUJ2bd0o2L/ECThFNVnEeneGjdGl+nHvfNc855MTgJr1e5O3WZoMnDlB9MeGmwyp3nPsLnJ8W+cocprybh96rzLh10Ohd99NQnSdG691YvNXRqcAS0BjTeVRgVrf5w0TrUHzV6tAa0e8WlqGjckaJ1qD9g9GhdrBEPLBrQeFdhVLT6w0Xr0CXt0fHT8+TXsetNXAwPe1dT8h8H64cW9izARHEdwrO1Q2+uv60sMfKRcRsqa4n8w1NLiS0c6Su7Ok3GZmXvzv2q5AukjeZ2ILeLxio5IiIiIiIiIqKz0/gH9E8UgruCcEgAAAAASUVORK5CYII="/>
+                </defs>
+                </svg>
+              </div>
+              <div class="add">
+                <a href="tel:02 9480 8728">02 9480 8728</a>
+              </div>
+            </div>
+            <div class="item">
+              <div class="icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                <rect y="-7.62939e-06" width="20" height="20" fill="url(#pattern0_37_1063)"/>
+                <defs>
+                <pattern id="pattern0_37_1063" patternContentUnits="objectBoundingBox" width="1" height="1">
+                <use xlink:href="#image0_37_1063" transform="scale(0.0111111)"/>
+                </pattern>
+                <image id="image0_37_1063" width="90" height="90" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFoAAABaCAYAAAA4qEECAAAACXBIWXMAAAsTAAALEwEAmpwYAAAEGUlEQVR4nO2aP4wNURTG3yJIROJfQqIh0WgkgkJFgyW20iEKJZ1GQSWKLUQUChJBgkq2oKKhEkJDQYFkJci+c5/wdu3e81bwyd0/Yp+dO3fu3Dsz773zJSd5yZs7597fO3PmzvemVhOJRCKRSCQSiUQikUgkEolEIpFIJBIF1LdvWMEKT1gBEkhmQHgx9hlrcsHGCJZphYcCGvNC1oTHaGB5kMoGsJgV7gpstEO+j2Es9QHaZ/luoVa4IbAxC/omgEU+LGuscCttMBMu9DpsrXAZwAJrURKu2UA7XQ6acLrsxXJ5MejaZq2gXRs8E05owq+eqWLCb61wKsvGIRW065ZFN3BYE370AOSfrHDcxqLZxMr2rbAb6OkErye+YL0tQUvhoFbQXQtZoTVBOGRjME5YpxVeto91Bj2TaJgJm2yJtMIuTRjtQsjjXMce29p5BBu0wrv5xmcCPRMjk3VssSWcaGAbKzTKhsOhgvBV17HTtubWF2xmwsekc/iADpKYOydcCmt7WmH5gZ69lAh7Uy8lwtsKwIJPuLRKbmC3S6v0Bj01EcJk2s3hex1r57s5cMXD6ebfwIBWYJfz5QLtut3pOOeP8NxhO3sky3Y2N+iMG/gHpUNMX4vLA9rJrA9oQUD7PJJyBSOm5RAatLPJwhUA2xZRTbTgoIuYNIeu5AKKIxboTnL+Botod9FAV9350x4OXGVBV9X5054OXLVBTy/sTVWcP+3uwL0KmbcQ0FVx/nROB64jQJfu/FG5RljRoFHSgoM4cB0FWiu0Wgr7bYueyj+CjVrhfYB878250vKZOZm5dQVo4/a1GhioOSqv8+fiwM1ZM2GfqxtXWdBZIed2/hwcuCJhJyesAGRf508THuV5By4G7ORkBfbklsIBrXDGdgzeYgkrDDnkHDLH2s6lFc4yob/Inh0VdAbIrakxhIup7/wRrloq+Yo5xjK+TxMuzcyNi4QdDXRmyOrvuOs2WP/8hWQ8CGXCfDZPlrYxxk00LyO25SoMdhTQLj2ZCf1JfVAT7nm9AuvhwDnONXfPTj55SZA50A0tiwNXBOzkExfYLjg5nhoXzRdys4lVrPDMce7sMHfvNhIMdKhK5v/jw0QDO7JCHlfYmvXJMmZlBwEdoZLRdn7NhHOmQtMAj37Caiac973MY1V2btCxIfPcihtlwm1dx1FjEhnf2IT5rAnHmHBHE8Zy54kAOxfoiO0CZUfoNuINupshcwTYXqB7ATIHhp0ZdFEbfK5QhFhzJtC9CJkDrd0ZdC9D5gAMnEALZORmkQpaICNIZVtBC2QEayOJBwlkBO3ZiQfEdLK4i8L1cd32feqvVPYiuSKR989ngaxKgi2VjPiwBTLKayMikUgkEolEIpFIJBKJRCKRSCQSiUS1Xtcfb1e8Uhd621sAAAAASUVORK5CYII="/>
+                </defs>
+                </svg>
+              </div>
+              <div class="add">
+                <a href="mailto:info@sir.net.au">info@sir.net.au</a>
+              </div>
+            </div>
+            <div class="item">
+              <div class="icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                <rect width="20" height="20" fill="url(#pattern0_37_1062)"/>
+                <defs>
+                <pattern id="pattern0_37_1062" patternContentUnits="objectBoundingBox" width="1" height="1">
+                <use xlink:href="#image0_37_1062" transform="scale(0.0111111)"/>
+                </pattern>
+                <image id="image0_37_1062" width="90" height="90" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFoAAABaCAYAAAA4qEECAAAACXBIWXMAAAsTAAALEwEAmpwYAAACxklEQVR4nO2cTW8TMRCGLQ58/AMo/EQ+biQ/IVwQEvwmSk+FKxckJBCe9gAia7enF7lUSFnCap21Z1zzPtJcIu+O/WR2NrIiO0cIIYQQQgghJB8At6PgRfT4GgUwCY8vUbBJc3G9EgUbM8F/x8a1CoBbS66Pv6vJWvCfynatgc+4FwRvgsf3qxC8Tp/l3sdc7ihcawSPV3sq4mXufazFNi86Cr7tmag/4D7mclsXXWSi0WjBFC0UXaUiIitaR1CkaIpuAlb0AeAT7l4InkWPkyDY1vx5hJm5XGX+lfd6Tu8uBE/xEXeKJRzO8SgIPmj8Dh0ycrnKzJlDELxPc16cLFVXSclxQlBuLleZufNIshdX9tUjXFBynBCUm8tVJmtdHk+WJfM40RIdM3MtWticteet63hRsiD4qSU6ZOZylcmZS5q7WrLFFS1l7lMK1flQNCjaVYYVLeXbWc2WeON7dGwsKFooegfrimRFi71Etg6xF8weLRS9F+uKZEWLvcT/rnUEj8vg8Xw4w1GK4LFKn1mN71n0anxd+sxqfLeit4IH4+u2HvetxncrejjD0fi64RwPrcZ3Kzrsf7TXVuN7Fn2ZZGS+3KqN71Z0bDgoWih6B+uKZEWLvUS2DrEXzB4tFL2XOWK416EnejW+jnsdFURvudehU9ED9zpMW8faany3vzoC9zp0RMeGo6uKjg0HRQtF72BdkaxosZfI1iH2grvs0YH/61ATvRpfx72OCqK33OvQqeiBex2mrWNtNb73l+GK/+uoLDo2HF1VdGw4KFpugOjSpxsEjx9auTRjal1W53UcK+bSjGXndaQDmopOyOOxWi7NmFjXLNJZQenMoEITOp06UbxwLs2YXNdsrk/uWirgNP1zXimXquQ565pNqrZ0QFPqRXNfWtfj3qbHKucbxwG5NOPQdRFCCCGEEEIIIYS4zvgFdudVwdkek5sAAAAASUVORK5CYII="/>
+                </defs>
+                </svg>
+              </div>
+              <div class="add">
+               <a href="tel:02 9520 5320">02 9520 5320</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <div class="sub-footer">
+      <div class="container">
+        <div class="sub-footer-wrapper">
+          <div class="left"><a href="#">Privacy Policy</a><a href="#">Terms & Condition </a></div>
+          <div class="right">2025 © Sydney Interventional Radiology. All Rights Reserved.</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- build:js scripts/main.min.js -->
+  <script src="./scripts/vendors/jquery.min.js"></script>
+  <script src="./scripts/vendors/popper.min.js"></script>
+  <script src="./scripts/vendors/bootstrap.min.js"></script>
+  <script src="./scripts/vendors/swiper.min.js"></script>
+  <script src="./scripts/core/base.js"></script>
+  <script src="./scripts/modules/theme-module.js"></script>
+  <script src="./scripts/bootstrapper.js"></script>
+  <!-- endbuild -->
+
+  <!--[if lte IE 9]>
+    <script src="javascripts/non-responsive.js"></script>
+  <![endif]-->
+</body>
+
+</html>

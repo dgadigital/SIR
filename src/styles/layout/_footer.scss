@@ -1,0 +1,180 @@
+//main: ../main.scss
+
+// -----------------------------------------------------------------------------
+// This file contains all styles related to the footer of the site/application.
+// -----------------------------------------------------------------------------
+
+footer {
+    background-color: $brand-light;
+    color: #fff;
+
+    a {
+        color: #fff;
+
+        &:hover {
+            color: #fff;
+        }
+    }
+
+    .logo-wrapper {
+        padding-bottom: 35px;
+
+        @media (max-width: 767px) {
+            text-align: center;
+        }
+    }
+
+    .footer-wrapper {
+        padding-top: 70px;
+        padding-bottom: 70px;
+
+        display: flex;
+        justify-content: space-between;
+        gap: 45px;
+
+        @media (max-width: 991px) {
+            flex-wrap: wrap;
+        }
+
+        @media (max-width: 991px) {
+            gap: 15px;
+        }
+    }
+
+    .menu-head {
+        padding-bottom: 14px;
+        margin-bottom: 15px;
+        border-bottom: 1px solid #fff;
+
+        display: flex;
+        align-items: center;
+
+        img {
+            width: 14px;
+            height: 14px;
+            display: none;
+            margin-left: 10px;
+
+            @media (max-width: 767px) {
+               display: block;
+            }
+        }
+    }
+
+    .company-info {
+        width: 20%;
+
+        @media (max-width: 991px) {
+            width: 100%;
+        }
+
+        .address {
+            .item {
+                padding-bottom: 25px;
+                align-items: start;
+
+                @media (max-width: 991px) {
+                     align-items: center;
+                     max-width: 450px;
+                }
+
+                .icon {
+                    margin-top: 3px;
+                    margin-right: 5px;
+                }
+            }
+        }
+    }
+
+    .quick-links {
+        width: 15%;
+
+        @media (max-width: 991px) {
+            width: 100%;
+        }
+    }
+
+    .what-we-do {
+        width: 50%;
+
+        @media (max-width: 991px) {
+            width: 100%;
+        }
+
+        ul {
+            column-count: 2;
+            column-gap: 60px;
+            list-style: none;
+            padding: 0;
+        }
+    }
+
+    .contact-us {
+        width: 15%;
+
+        @media (max-width: 991px) {
+            width: 100%;
+        }
+    }
+
+    .address {
+        .item {
+            display: flex;
+            align-items: center;
+            padding-bottom: 10px;
+
+            .icon {
+                margin-right: 5px;
+            }
+        }
+    }
+
+    ul {
+        padding: 0;
+        margin: 0;
+        list-style: none;
+
+         @media (max-width: 767px) {
+            display: none;
+        }
+       
+
+        &.show {
+            display: block;
+        }
+
+        li {
+            padding-bottom: 10px;
+        }
+    }
+
+    .sub-footer {
+        padding: 10px 0;
+        background-color: $brand-color;
+
+        .sub-footer-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            @media (max-width: 991px) {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        .left {
+            @media (max-width: 991px) {
+                padding-bottom: 10px;
+            }
+
+            a {
+                padding-right: 50px;
+
+                &:last-child {
+                    padding-right: 0;
+                }
+            }
+        }
+    }
+}

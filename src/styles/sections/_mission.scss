@@ -1,0 +1,62 @@
+.mission {
+    .content-wrapper {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        max-width: 768px;
+        margin: 0 auto;
+        gap: 20px;
+
+        .item {
+            width: calc(25% - 20px);
+            text-align: center;
+
+            @media (max-width: 991px) {
+                width: calc(50% - 20px);
+            }
+
+            @media (max-width: 767px) {
+                width: 100%;
+            }
+
+            .title {
+                padding-top: 10px;
+                font-size: 24px;
+                font-weight: 700;
+            }
+        }
+    }
+}
+
+.vision {
+    .content-wrapper {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        max-width: 768px;
+        margin: 0 auto;
+        gap: 20px;
+
+        .item {
+            display: flex;
+            width: calc(50% - 20px);
+
+             @media (max-width: 767px) {
+                width: 100%;
+            }
+        }
+
+        .content {
+            padding-left: 30px;
+            .title {
+                padding-bottom: 10px;
+                font-size: 32px;
+                font-weight: 700;
+
+                @media (max-width: 767px) {
+                    font-size: 24px;
+                }
+            }
+        }
+    }
+}

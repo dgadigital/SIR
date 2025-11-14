@@ -1,0 +1,53 @@
+.clinic-locations {
+
+
+    .clinic-wrapper {
+        padding-bottom: 100px;
+
+        &:last-child {
+            padding-bottom: 0;
+        }
+
+        .clinics {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .item {
+            width: calc(25% - 25px);
+
+            @media (max-width: 991px) {
+                 width: calc(50% - 25px);
+            }
+
+            @media (max-width: 767px) {
+                 width: calc(100% - 25px);
+                 text-align: center;
+            }
+
+            .image-wrapper {
+                height: 133px;
+                display: flex;
+                align-items: center;
+
+                @media (max-width: 767px) {
+                    justify-content: center;
+                }
+            }
+
+            .title {
+                padding-top: 10px;
+                padding-bottom: 15px;
+                font-family: $font-TimesNewRoman;
+                font-style: italic;
+                font-weight: 600;
+                font-size: 24px;
+            }
+
+            .address {
+                padding-bottom: 20px;
+            }
+        }
+    }
+}

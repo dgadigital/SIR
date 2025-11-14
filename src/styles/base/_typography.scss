@@ -1,0 +1,33 @@
+//main: ../main.scss
+
+/**
+ * Basic typography style for copy text
+ */
+body {
+  color: $text-color;
+  font: normal 14px / 1.4 $text-font-stack;
+}
+
+h1,
+h2 {
+  font-size: 44px;
+  font-family: $font-TimesNewRoman;
+  font-style: italic;
+
+  @media (max-width: 767px) {
+      font-size: 36px;
+  }
+}
+
+.ticker {
+  font-size: 14px;
+  font-family: $font-helvetica;
+  font-weight: 700;
+  color: $brand-secondary;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+strong {
+  font-weight: 700;
+}
